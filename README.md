@@ -105,7 +105,7 @@ The project will:
 
 ## 👨‍💻 Author
 
-Ali Raza
+**Ali Raza**
 
 Python Developer | AI Automation Learner
 
